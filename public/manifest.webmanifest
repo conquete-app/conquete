@@ -1,0 +1,18 @@
+{
+  "name": "Conquête",
+  "short_name": "Conquête",
+  "description": "Stratégie au tour par tour entre amis, 1939. De 2 à 4 joueurs, chacun sur son téléphone.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2E8D5",
+  "theme_color": "#F2E8D5",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,1198 @@
+[
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "zone": "joueurs",
+  "capital": "Berlin",
+  "home": "de",
+  "coastal": true,
+  "land": [
+   "baviere",
+   "danemark",
+   "pologne",
+   "rhenanie",
+   "tchecoslovaquie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "rhenanie",
+  "name": "Rhénanie",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "de",
+  "coastal": true,
+  "land": [
+   "baviere",
+   "benelux",
+   "berlin",
+   "france"
+  ],
+  "strait": []
+ },
+ {
+  "id": "baviere",
+  "name": "Bavière",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "de",
+  "coastal": false,
+  "land": [
+   "autriche",
+   "berlin",
+   "rhenanie",
+   "tchecoslovaquie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "autriche",
+  "name": "Autriche",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "de",
+  "coastal": false,
+  "land": [
+   "baviere",
+   "hongrie",
+   "italie-nord",
+   "tchecoslovaquie",
+   "yougoslavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "moscou",
+  "name": "Moscou",
+  "zone": "joueurs",
+  "capital": "Moscou",
+  "home": "su",
+  "coastal": false,
+  "land": [
+   "bielorussie",
+   "caucase",
+   "leningrad",
+   "pays-baltes",
+   "ukraine",
+   "volga"
+  ],
+  "strait": []
+ },
+ {
+  "id": "leningrad",
+  "name": "Leningrad",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "su",
+  "coastal": true,
+  "land": [
+   "finlande",
+   "moscou",
+   "oural",
+   "pays-baltes",
+   "scandinavie",
+   "volga"
+  ],
+  "strait": []
+ },
+ {
+  "id": "ukraine",
+  "name": "Ukraine",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "su",
+  "coastal": true,
+  "land": [
+   "bielorussie",
+   "caucase",
+   "hongrie",
+   "moscou",
+   "pologne",
+   "roumanie",
+   "tchecoslovaquie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "volga",
+  "name": "Volga",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "su",
+  "coastal": false,
+  "land": [
+   "caucase",
+   "kazakhstan",
+   "leningrad",
+   "moscou",
+   "oural"
+  ],
+  "strait": []
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "zone": "joueurs",
+  "capital": "Rome",
+  "home": "it",
+  "coastal": true,
+  "land": [
+   "italie-nord",
+   "italie-sud",
+   "piemont-ligurie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "italie-nord",
+  "name": "Italie du Nord",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "it",
+  "coastal": true,
+  "land": [
+   "autriche",
+   "piemont-ligurie",
+   "rome",
+   "yougoslavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "piemont-ligurie",
+  "name": "Piémont-Ligurie",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "it",
+  "coastal": true,
+  "land": [
+   "france",
+   "italie-nord",
+   "rome"
+  ],
+  "strait": []
+ },
+ {
+  "id": "italie-sud",
+  "name": "Italie du Sud",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "it",
+  "coastal": true,
+  "land": [
+   "rome"
+  ],
+  "strait": []
+ },
+ {
+  "id": "tokyo",
+  "name": "Tokyo",
+  "zone": "joueurs",
+  "capital": "Tokyo",
+  "home": "jp",
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "coree"
+  ]
+ },
+ {
+  "id": "coree",
+  "name": "Corée",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "jp",
+  "coastal": true,
+  "land": [
+   "extreme-orient",
+   "mandchourie"
+  ],
+  "strait": [
+   "tokyo"
+  ]
+ },
+ {
+  "id": "mandchourie",
+  "name": "Mandchourie",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "jp",
+  "coastal": true,
+  "land": [
+   "chine-nord",
+   "coree",
+   "extreme-orient",
+   "mongolie-interieure",
+   "siberie-orientale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "mongolie-interieure",
+  "name": "Mongolie intérieure",
+  "zone": "joueurs",
+  "capital": null,
+  "home": "jp",
+  "coastal": false,
+  "land": [
+   "chine-nord",
+   "mandchourie",
+   "mongolie",
+   "siberie-orientale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "grande-bretagne",
+  "name": "Grande-Bretagne",
+  "zone": "europe",
+  "capital": "Londres",
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "france",
+   "irlande"
+  ]
+ },
+ {
+  "id": "irlande",
+  "name": "Irlande",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "grande-bretagne"
+  ]
+ },
+ {
+  "id": "islande",
+  "name": "Islande",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": []
+ },
+ {
+  "id": "france",
+  "name": "France",
+  "zone": "europe",
+  "capital": "Paris",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "benelux",
+   "espagne",
+   "piemont-ligurie",
+   "rhenanie"
+  ],
+  "strait": [
+   "grande-bretagne"
+  ]
+ },
+ {
+  "id": "espagne",
+  "name": "Espagne",
+  "zone": "europe",
+  "capital": "Madrid",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "france",
+   "portugal"
+  ],
+  "strait": [
+   "maroc"
+  ]
+ },
+ {
+  "id": "portugal",
+  "name": "Portugal",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "espagne"
+  ],
+  "strait": []
+ },
+ {
+  "id": "benelux",
+  "name": "Benelux",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "france",
+   "rhenanie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "danemark",
+  "name": "Danemark",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "berlin"
+  ],
+  "strait": [
+   "scandinavie"
+  ]
+ },
+ {
+  "id": "scandinavie",
+  "name": "Scandinavie",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "finlande",
+   "leningrad"
+  ],
+  "strait": [
+   "danemark"
+  ]
+ },
+ {
+  "id": "finlande",
+  "name": "Finlande",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "leningrad",
+   "scandinavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "pologne",
+  "name": "Pologne",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "berlin",
+   "bielorussie",
+   "pays-baltes",
+   "tchecoslovaquie",
+   "ukraine"
+  ],
+  "strait": []
+ },
+ {
+  "id": "pays-baltes",
+  "name": "Pays baltes",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "bielorussie",
+   "leningrad",
+   "moscou",
+   "pologne"
+  ],
+  "strait": []
+ },
+ {
+  "id": "tchecoslovaquie",
+  "name": "Tchécoslovaquie",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": false,
+  "land": [
+   "autriche",
+   "baviere",
+   "berlin",
+   "hongrie",
+   "pologne",
+   "ukraine"
+  ],
+  "strait": []
+ },
+ {
+  "id": "hongrie",
+  "name": "Hongrie",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": false,
+  "land": [
+   "autriche",
+   "roumanie",
+   "tchecoslovaquie",
+   "ukraine",
+   "yougoslavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "roumanie",
+  "name": "Roumanie",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "balkans-sud",
+   "hongrie",
+   "ukraine",
+   "yougoslavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "yougoslavie",
+  "name": "Yougoslavie",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "autriche",
+   "balkans-sud",
+   "hongrie",
+   "italie-nord",
+   "roumanie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "balkans-sud",
+  "name": "Balkans du Sud",
+  "zone": "europe",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "roumanie",
+   "turquie",
+   "yougoslavie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "bielorussie",
+  "name": "Biélorussie",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": false,
+  "land": [
+   "moscou",
+   "pays-baltes",
+   "pologne",
+   "ukraine"
+  ],
+  "strait": []
+ },
+ {
+  "id": "caucase",
+  "name": "Caucase",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "iran-afghanistan",
+   "kazakhstan",
+   "moscou",
+   "turquie",
+   "ukraine",
+   "volga"
+  ],
+  "strait": []
+ },
+ {
+  "id": "oural",
+  "name": "Oural",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "kazakhstan",
+   "leningrad",
+   "siberie-occidentale",
+   "volga"
+  ],
+  "strait": []
+ },
+ {
+  "id": "kazakhstan",
+  "name": "Kazakhstan",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": false,
+  "land": [
+   "caucase",
+   "chine-nord",
+   "iran-afghanistan",
+   "oural",
+   "siberie-occidentale",
+   "volga"
+  ],
+  "strait": []
+ },
+ {
+  "id": "siberie-occidentale",
+  "name": "Sibérie occidentale",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "chine-nord",
+   "kazakhstan",
+   "mongolie",
+   "oural",
+   "siberie-orientale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "siberie-orientale",
+  "name": "Sibérie orientale",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "extreme-orient",
+   "mandchourie",
+   "mongolie",
+   "mongolie-interieure",
+   "siberie-occidentale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "extreme-orient",
+  "name": "Extrême-Orient russe",
+  "zone": "urss",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "coree",
+   "mandchourie",
+   "siberie-orientale"
+  ],
+  "strait": [
+   "alaska"
+  ]
+ },
+ {
+  "id": "turquie",
+  "name": "Turquie",
+  "zone": "asie",
+  "capital": "Ankara",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "balkans-sud",
+   "caucase",
+   "iran-afghanistan",
+   "levant-irak"
+  ],
+  "strait": []
+ },
+ {
+  "id": "levant-irak",
+  "name": "Levant-Irak",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "arabie",
+   "egypte",
+   "iran-afghanistan",
+   "turquie"
+  ],
+  "strait": []
+ },
+ {
+  "id": "iran-afghanistan",
+  "name": "Iran-Afghanistan",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "caucase",
+   "chine-nord",
+   "inde",
+   "kazakhstan",
+   "levant-irak",
+   "turquie"
+  ],
+  "strait": [
+   "arabie"
+  ]
+ },
+ {
+  "id": "arabie",
+  "name": "Arabie",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "levant-irak"
+  ],
+  "strait": [
+   "iran-afghanistan"
+  ]
+ },
+ {
+  "id": "inde",
+  "name": "Inde",
+  "zone": "asie",
+  "capital": "New Delhi",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "birmanie",
+   "chine-centrale",
+   "chine-nord",
+   "iran-afghanistan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "birmanie",
+  "name": "Birmanie",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "chine-centrale",
+   "chine-sud",
+   "inde",
+   "indochine-siam"
+  ],
+  "strait": []
+ },
+ {
+  "id": "indochine-siam",
+  "name": "Indochine-Siam",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "birmanie",
+   "chine-sud"
+  ],
+  "strait": [
+   "indes-neerlandaises"
+  ]
+ },
+ {
+  "id": "chine-nord",
+  "name": "Chine du Nord",
+  "zone": "asie",
+  "capital": "Pékin",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "chine-centrale",
+   "inde",
+   "iran-afghanistan",
+   "kazakhstan",
+   "mandchourie",
+   "mongolie",
+   "mongolie-interieure",
+   "siberie-occidentale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "chine-centrale",
+  "name": "Chine centrale",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "birmanie",
+   "chine-nord",
+   "chine-sud",
+   "inde"
+  ],
+  "strait": []
+ },
+ {
+  "id": "chine-sud",
+  "name": "Chine du Sud",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "birmanie",
+   "chine-centrale",
+   "indochine-siam"
+  ],
+  "strait": []
+ },
+ {
+  "id": "mongolie",
+  "name": "Mongolie",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": false,
+  "land": [
+   "chine-nord",
+   "mongolie-interieure",
+   "siberie-occidentale",
+   "siberie-orientale"
+  ],
+  "strait": []
+ },
+ {
+  "id": "indes-neerlandaises",
+  "name": "Indes néerlandaises",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "indochine-siam",
+   "philippines"
+  ]
+ },
+ {
+  "id": "philippines",
+  "name": "Philippines",
+  "zone": "asie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "indes-neerlandaises"
+  ]
+ },
+ {
+  "id": "maroc",
+  "name": "Maroc",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-occidentale",
+   "algerie-tunisie"
+  ],
+  "strait": [
+   "espagne"
+  ]
+ },
+ {
+  "id": "algerie-tunisie",
+  "name": "Algérie-Tunisie",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-occidentale",
+   "libye",
+   "maroc"
+  ],
+  "strait": []
+ },
+ {
+  "id": "libye",
+  "name": "Libye",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-occidentale",
+   "algerie-tunisie",
+   "egypte",
+   "soudan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "egypte",
+  "name": "Égypte",
+  "zone": "afrique",
+  "capital": "Le Caire",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "levant-irak",
+   "libye",
+   "soudan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "soudan",
+  "name": "Soudan",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-est",
+   "afrique-occidentale",
+   "congo-angola",
+   "egypte",
+   "ethiopie",
+   "libye"
+  ],
+  "strait": []
+ },
+ {
+  "id": "ethiopie",
+  "name": "Éthiopie",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-est",
+   "soudan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "afrique-occidentale",
+  "name": "Afrique occidentale",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "algerie-tunisie",
+   "congo-angola",
+   "libye",
+   "maroc",
+   "soudan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "congo-angola",
+  "name": "Congo-Angola",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-est",
+   "afrique-occidentale",
+   "afrique-sud",
+   "soudan"
+  ],
+  "strait": []
+ },
+ {
+  "id": "afrique-est",
+  "name": "Afrique de l'Est",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-sud",
+   "congo-angola",
+   "ethiopie",
+   "soudan"
+  ],
+  "strait": [
+   "madagascar"
+  ]
+ },
+ {
+  "id": "afrique-sud",
+  "name": "Afrique du Sud",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "afrique-est",
+   "congo-angola"
+  ],
+  "strait": []
+ },
+ {
+  "id": "madagascar",
+  "name": "Madagascar",
+  "zone": "afrique",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "afrique-est"
+  ]
+ },
+ {
+  "id": "alaska",
+  "name": "Alaska",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "canada-ouest"
+  ],
+  "strait": [
+   "extreme-orient"
+  ]
+ },
+ {
+  "id": "canada-ouest",
+  "name": "Canada Ouest",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "alaska",
+   "canada-est",
+   "etats-unis-centre",
+   "etats-unis-ouest"
+  ],
+  "strait": []
+ },
+ {
+  "id": "canada-est",
+  "name": "Canada Est",
+  "zone": "ameriques",
+  "capital": "Ottawa",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "canada-ouest",
+   "etats-unis-centre",
+   "etats-unis-est"
+  ],
+  "strait": []
+ },
+ {
+  "id": "groenland",
+  "name": "Groenland",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": []
+ },
+ {
+  "id": "etats-unis-ouest",
+  "name": "États-Unis Ouest",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "canada-ouest",
+   "etats-unis-centre",
+   "mexique"
+  ],
+  "strait": []
+ },
+ {
+  "id": "etats-unis-centre",
+  "name": "États-Unis Centre",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "canada-est",
+   "canada-ouest",
+   "etats-unis-est",
+   "etats-unis-ouest",
+   "mexique"
+  ],
+  "strait": []
+ },
+ {
+  "id": "etats-unis-est",
+  "name": "États-Unis Est",
+  "zone": "ameriques",
+  "capital": "Washington",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "canada-est",
+   "etats-unis-centre"
+  ],
+  "strait": []
+ },
+ {
+  "id": "mexique",
+  "name": "Mexique",
+  "zone": "ameriques",
+  "capital": "Mexico",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "amerique-centrale",
+   "etats-unis-centre",
+   "etats-unis-ouest"
+  ],
+  "strait": []
+ },
+ {
+  "id": "amerique-centrale",
+  "name": "Amérique centrale-Caraïbes",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "colombie-venezuela",
+   "mexique"
+  ],
+  "strait": []
+ },
+ {
+  "id": "colombie-venezuela",
+  "name": "Colombie-Venezuela",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "amerique-centrale",
+   "andes",
+   "bresil-nord"
+  ],
+  "strait": []
+ },
+ {
+  "id": "andes",
+  "name": "Andes",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "argentine",
+   "bresil-nord",
+   "bresil-sud",
+   "colombie-venezuela"
+  ],
+  "strait": []
+ },
+ {
+  "id": "bresil-nord",
+  "name": "Brésil Nord",
+  "zone": "ameriques",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "andes",
+   "bresil-sud",
+   "colombie-venezuela"
+  ],
+  "strait": []
+ },
+ {
+  "id": "bresil-sud",
+  "name": "Brésil Sud",
+  "zone": "ameriques",
+  "capital": "Rio de Janeiro",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "andes",
+   "argentine",
+   "bresil-nord"
+  ],
+  "strait": []
+ },
+ {
+  "id": "argentine",
+  "name": "Argentine",
+  "zone": "ameriques",
+  "capital": "Buenos Aires",
+  "home": null,
+  "coastal": true,
+  "land": [
+   "andes",
+   "bresil-sud"
+  ],
+  "strait": []
+ },
+ {
+  "id": "australie-ouest",
+  "name": "Australie Ouest",
+  "zone": "oceanie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "australie-est"
+  ],
+  "strait": []
+ },
+ {
+  "id": "australie-est",
+  "name": "Australie Est",
+  "zone": "oceanie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [
+   "australie-ouest"
+  ],
+  "strait": [
+   "nouvelle-guinee"
+  ]
+ },
+ {
+  "id": "nouvelle-zelande",
+  "name": "Nouvelle-Zélande",
+  "zone": "oceanie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": []
+ },
+ {
+  "id": "nouvelle-guinee",
+  "name": "Nouvelle-Guinée",
+  "zone": "oceanie",
+  "capital": null,
+  "home": null,
+  "coastal": true,
+  "land": [],
+  "strait": [
+   "australie-est"
+  ]
+ }
+]

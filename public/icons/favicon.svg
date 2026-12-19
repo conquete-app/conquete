@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#F2E8D5"/>
+  <g transform="translate(256 256) scale(1)">
+    <circle r="150" fill="#C9D6D3" stroke="#2B2A26" stroke-width="10"/>
+    <ellipse rx="62" ry="150" stroke="#2B2A26" stroke-width="5" fill="none" opacity="0.45"/>
+    <ellipse rx="118" ry="150" stroke="#2B2A26" stroke-width="5" fill="none" opacity="0.45"/>
+    <line x1="-150" y1="0" x2="150" y2="0" stroke="#2B2A26" stroke-width="5" fill="none" opacity="0.45"/>
+    <line x1="-130" y1="-75" x2="130" y2="-75" stroke="#2B2A26" stroke-width="5" fill="none" opacity="0.45"/>
+    <line x1="-130" y1="75" x2="130" y2="75" stroke="#2B2A26" stroke-width="5" fill="none" opacity="0.45"/>
+    <path d="M0 -205 L34 -34 L205 0 L34 34 L0 205 L-34 34 L-205 0 L-34 -34 Z" fill="#2B2A26"/>
+    <path d="M0 -205 L34 -34 L0 0 Z" fill="#B23A2B"/>
+    <path d="M0 -205 L-34 -34 L0 0 Z" fill="#8C2A1F"/>
+    <path d="M0 205 L34 34 L0 0 Z" fill="#555147"/>
+    <path d="M205 0 L34 34 L0 0 Z" fill="#555147"/>
+    <path d="M-205 0 L-34 -34 L0 0 Z" fill="#555147"/>
+    <circle r="17" fill="#F2E8D5" stroke="#2B2A26" stroke-width="7"/>
+  </g>
+</svg>

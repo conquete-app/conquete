@@ -1,0 +1,11 @@
+# Configuration Render : un service web gratuit, créé en un clic avec le lien
+# https://render.com/deploy?repo=https://github.com/<compte>/<dépôt>  (ou New → Blueprint).
+services:
+  - type: web
+    name: conquete
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
